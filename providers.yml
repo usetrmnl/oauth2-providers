@@ -2404,7 +2404,7 @@
   category: entertainment
   authorize_url: https://cloud.ouraring.com/oauth/authorize
   token_url: https://api.ouraring.com/oauth/token
-  pkce_enabled: 'yes'
+  pkce_enabled: 'no'
   token_site: https://api.ouraring.com
 
 - keyname: outreach
