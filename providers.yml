@@ -612,10 +612,13 @@
 - keyname: buffer
   display_name: Buffer
   category: marketing
-  authorize_url: https://bufferapp.com/oauth2/authorize
-  token_url: https://api.bufferapp.com/1/oauth2/token.json
-  pkce_enabled: 'no'
-  notes: 'Profile endpoint: https://api.bufferapp.com/1/user.json'
+  authorize_url: https://auth.buffer.com/auth
+  token_url: https://auth.buffer.com/token
+  scopes: 'posts:read ideas:read account:read offline_access'
+  pkce_enabled: 'yes'
+  auth_params: '{"prompt":"consent"}'
+  help_url: https://developers.buffer.com/guides/authentication.html
+  notes: 'GraphQL API at https://api.buffer.com — include offline_access scope to receive a refresh_token. Refresh tokens rotate (old invalidates on each refresh).'
 
 - keyname: bullhorn
   display_name: Bullhorn
